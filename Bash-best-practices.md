@@ -67,3 +67,23 @@ There is no standard indentation in shell scripts. However, it is recommended to
 >   done
 
 Don't be afraid to use as many spaces as you want. Bash is not restrictive about spacing and indentation. The important part is to make it understandable and easy to read and be able to interpret where everything goes and what's related to what.
+
+## **Comments**
+Comments are some stuff to write in your bash script to help understand what each portion of code belongs to and what it does. In a short summary, a comment can make it easy to help understand what a portion of code is.
+
+For example:
+A comment is written after placing '#' before your intended summary.
+
+#Writing an if statement to do @@@ stuff
+
+if @@@@
+ 
+ then
+
+  @@@@
+ 
+ else
+  
+  @@@@
+
+fi
