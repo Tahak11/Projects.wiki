@@ -88,7 +88,7 @@ if @@@@
 
 fi
 
-**## Variable Naming:**
+## **Variable Naming:**
 Variable naming is created to give a variable (A) a string or and integer to be able to use it in the script.
 
 For example:
