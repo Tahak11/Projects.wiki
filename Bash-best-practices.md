@@ -98,4 +98,7 @@ A=$(date +%m-%d-%Y)
 
 This allows us to put an argument into the variable (A) and display the variable to the screen using 'echo'. The variable (A) will display the current day's date. This is just an easy example of how a variable could be used. The variable's arguments could also include commands done in a regular unix terminal. A user can create a variable to display a long list of a directory '_ls_ command' 'B=ls' 'echo B' this will allow the script to run whatever the argument is for the variable '_B_'
 
-These were just 3 easy practices to get you started on a bash script.
+These were just 3 easy practices to get you started on a bash script. To learn more about Linux Bash scripting these are some good sources;
+
+- https://ryanstutorials.net/bash-scripting-tutorial/bash-script.php
+- https://linuxconfig.org/bash-scripting-tutorial-for-beginners
