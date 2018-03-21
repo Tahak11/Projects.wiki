@@ -105,4 +105,3 @@ These were just 3 easy practices to get you started on a bash script. To learn m
 - https://linuxconfig.org/bash-scripting-tutorial-for-beginners
 
 
-bleh blah bloop
