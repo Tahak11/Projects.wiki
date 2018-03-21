@@ -103,3 +103,6 @@ These were just 3 easy practices to get you started on a bash script. To learn m
 
 - https://ryanstutorials.net/bash-scripting-tutorial/bash-script.php
 - https://linuxconfig.org/bash-scripting-tutorial-for-beginners
+
+
+bleh blah bloop
